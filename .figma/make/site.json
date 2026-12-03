@@ -1,0 +1,10 @@
+{
+  "description": "A React-based project page showcasing design details and resources, helping users explore the project and understand its visual direction.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
